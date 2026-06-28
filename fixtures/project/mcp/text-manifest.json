@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "texts": {
+    "S03_014_LINE_001": {
+      "sceneId": "S03_014",
+      "speaker": "narrator",
+      "status": "active"
+    },
+    "S03_014_LINE_002": {
+      "sceneId": "S03_014",
+      "speaker": "heroine",
+      "status": "active"
+    },
+    "S03_014_LINE_003": {
+      "sceneId": "S03_014",
+      "speaker": "hero",
+      "status": "active"
+    },
+    "S01_001_LINE_001": {
+      "sceneId": "S01_001",
+      "speaker": "narrator",
+      "status": "active"
+    },
+    "S01_001_LINE_002": {
+      "sceneId": "S01_001",
+      "speaker": "heroine",
+      "status": "active"
+    },
+    "S01_001_LINE_003": {
+      "sceneId": "S01_001",
+      "speaker": "hero",
+      "status": "active"
+    },
+    "S01_001_LINE_004": {
+      "sceneId": "S01_001",
+      "speaker": "heroine",
+      "status": "active"
+    }
+  }
+}

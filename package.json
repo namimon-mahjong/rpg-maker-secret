@@ -1,0 +1,19 @@
+{
+  "name": "rpgmaker-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RPG Maker MZ MCP tooling for .scene to managed map events.",
+  "type": "commonjs",
+  "bin": {
+    "rpgmaker-mcp": "src/cli.js",
+    "rpgmaker-mcp-server": "src/mcp-server.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build:sample": "node src/cli.js build-scene fixtures/story/ch03/S03_014.scene --project fixtures/project --out /tmp/rpgmaker-mcp-eventspec.json",
+    "dry-run:sample": "node src/cli.js dry-run fixtures/story/ch03/S03_014.scene --project fixtures/project"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

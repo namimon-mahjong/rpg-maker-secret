@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "maps": {
+    "12": {
+      "bed_side": {
+        "x": 10,
+        "y": 8,
+        "direction": 2
+      },
+      "door_front": {
+        "x": 4,
+        "y": 13,
+        "direction": 8
+      }
+    }
+  }
+}

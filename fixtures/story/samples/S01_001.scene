@@ -1,0 +1,39 @@
+@scene S01_001
+@title Lost Pendant
+@map 12
+@anchor bed_side
+@trigger action
+@actors hero heroine
+
+@bgm town_night
+
+@narration
+The inn has grown quiet, but a faint light glimmers near the bedside.
+
+@face heroine worried
+@say heroine
+"I think I dropped my pendant somewhere in this room."
+
+@say hero
+"Then we should look before the morning crowd arrives."
+
+@move heroine door_front
+@se Cursor1
+@wait 20
+
+@choice
+- "Search the room" -> search
+- "Ask the innkeeper" -> ask_innkeeper
+
+@label search
+@switch 42 true
+@say heroine
+"Thank you. I feel better knowing we checked carefully."
+@jump end
+
+@label ask_innkeeper
+@call_common_event CE_LEAVE_INN
+@jump end
+
+@label end
+@end

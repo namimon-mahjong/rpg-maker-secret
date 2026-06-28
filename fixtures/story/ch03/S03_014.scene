@@ -1,0 +1,39 @@
+@scene S03_014
+@title 宿屋の夜
+@map 12
+@anchor bed_side
+@trigger autorun
+@actors hero heroine
+
+@bgm town_night
+
+@narration
+夜の宿屋は静まり返っていた。
+
+@face heroine smile
+@say heroine
+「おかえり。」
+
+@say hero
+「ただいま。」
+
+@move heroine door_front
+@se Door1
+@wait 30
+
+@label after_talk
+
+@choice
+- 「休む」 -> rest
+- 「外へ出る」 -> leave
+
+@label rest
+@switch 42 true
+@jump end
+
+@label leave
+@call_common_event CE_LEAVE_INN
+@jump end
+
+@label end
+@end

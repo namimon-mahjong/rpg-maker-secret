@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mcp/schemas/event-spec.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "sceneId",
+    "mapId",
+    "eventName",
+    "anchor",
+    "trigger",
+    "source",
+    "hash",
+    "commands"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "sceneId": { "type": "string", "pattern": "^S[0-9]{2}_[0-9]{3}$" },
+    "title": { "type": "string" },
+    "mapId": { "type": "integer", "minimum": 1 },
+    "eventName": { "type": "string", "pattern": "^AUTO_[A-Z0-9_]+$" },
+    "anchor": { "type": "string" },
+    "trigger": { "type": "string", "enum": ["action", "player_touch", "event_touch", "autorun", "parallel"] },
+    "actors": { "type": "array", "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" } },
+    "source": { "type": ["string", "null"] },
+    "generator": { "type": "string" },
+    "version": { "type": "integer" },
+    "hash": { "type": "string" },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["commandId", "type"],
+        "properties": {
+          "commandId": { "type": "string", "pattern": "^CMD_[0-9]{5}$" },
+          "type": {
+            "type": "string",
+            "enum": [
+              "show_text_ref",
+              "show_picture_ref",
+              "move_to",
+              "face",
+              "wait",
+              "play_se",
+              "play_bgm",
+              "fade_in",
+              "fade_out",
+              "switch",
+              "variable",
+              "choice",
+              "call_common_event",
+              "label",
+              "jump"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
